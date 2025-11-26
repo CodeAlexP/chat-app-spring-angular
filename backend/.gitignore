@@ -1,0 +1,15 @@
+# Build output
+/target/
+
+# IntelliJ / Eclipse / VSCode project files
+*.iml
+*.class
+*.jar
+*.war
+/.idea/
+/.project
+/.classpath
+/.settings/
+
+# Maven wrapper files
+/.mvn/
